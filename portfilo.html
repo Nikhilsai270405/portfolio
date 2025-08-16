@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nikhil Sai Nallapati - Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Hero Header */
+    header {
+      background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+      color: #fff;
+      text-align: center;
+      padding: 4rem 1rem;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      font-weight: bold;
+    }
+    header .tagline {
+      font-size: 1.3rem;
+      margin-top: 10px;
+      color: #dcdcdc;
+    }
+    .buttons {
+      margin-top: 1.5rem;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 10px 20px;
+      margin: 0 10px;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+    .btn.github {
+      background: #f39c12;
+      color: #fff;
+    }
+    .btn.linkedin {
+      background: #0a66c2;
+      color: #fff;
+    }
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    /* Navbar */
+    nav {
+      background: #16213e;
+      padding: 0.7rem;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #f39c12;
+    }
+
+    /* Sections */
+    section {
+      padding: 2rem 10%;
+    }
+    h2 {
+      color: #16213e;
+      border-bottom: 2px solid #f39c12;
+      display: inline-block;
+      margin-bottom: 1rem;
+    }
+
+    /* Card Styling */
+    .skills, .education, .projects, .certifications {
+      display: grid;
+      gap: 1rem;
+    }
+    .card {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* Projects Grid */
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .projects h3 {
+      margin: 0;
+      color: #16213e;
+    }
+    .projects a {
+      display: inline-block;
+      margin-top: 10px;
+      text-decoration: none;
+      background: #f39c12;
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .projects a:hover {
+      background: #16213e;
+    }
+
+    /* Skills Grid */
+    .skills {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr); /* 4 per row */
+      gap: 1.5rem;
+      text-align: center;
+    }
+    .skills .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 1rem;
+    }
+    .skills img {
+      margin-bottom: 10px;
+      width: 40px;
+      height: 40px;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background: #1a1a2e;
+      color: #fff;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+    .social a {
+      margin: 0 0.5rem;
+      color: #f39c12;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <header>
+    <h1>Nikhil Sai Nallapati</h1>
+    <p class="tagline">Software Engineer | Data Structures & Algorithms | AI & ML Enthusiast</p>
+    <div class="buttons">
+      <a href="https://github.com/Nikhilsai270405" target="_blank" class="btn github">GitHub</a>
+      <a href="https://www.linkedin.com/in/nikhil-sai-nallapati-978867308/" target="_blank" class="btn linkedin">LinkedIn</a>
+    </div>
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate and analytical Computer Science undergraduate with strong foundations in Data Structures,
+      Algorithms, and Software Engineering principles. I enjoy solving complex problems and developing intelligent,
+      scalable solutions that address real-world challenges. My interests lie in Artificial Intelligence, Machine
+      Learning, and Data Science, where I have worked on several projects ranging from sentiment analysis to
+      recommendation systems.
+    </p>
+    <p>
+      Along with technical expertise in languages like Java, Python, and SQL, I bring strong adaptability,
+      leadership, and time management skills that allow me to collaborate effectively in diverse teams.
+      I am constantly motivated to explore emerging technologies such as Cloud Computing, IoT, and Data Analytics
+      to expand my knowledge and deliver impactful solutions.
+    </p>
+    <p>
+      My goal is to leverage my skills and continuous learning mindset to contribute to innovative projects,
+      excel in the field of AI/ML, and pursue a career as a full-stack developer or data-driven problem solver
+      in the tech industry.
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="education">
+      <div class="card"><b>Geethanjali College of Engineering and Technology</b><br> B.S. in Computer Science<br>CGPA: 8.17 (2022-2026)</div>
+      <div class="card"><b>Sri Chaitanya Junior College</b><br>Intermediate (MPC)<br>Percentage: 86% (2020-2022)</div>
+      <div class="card"><b>Montessori English Medium School</b><br>SSC<br>Percentage: 89% (2020)</div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+        <p>Java</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python">
+        <p>Python</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="SQL">
+        <p>SQL</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powerbi/powerbi-original.svg" alt="Power BI">
+        <p>Power BI</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/906/906175.png" alt="Leadership">
+        <p>Leadership</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/684/684908.png" alt="Time Management">
+        <p>Time Management</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Problem Solving">
+        <p>Problem Solving</p>
+      </div>
+      <div class="card">
+        <img src="https://cdn-icons-png.flaticon.com/512/4315/4315445.png" alt="Adaptability">
+        <p>Adaptability</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Malpractice Detection (AI)</h3>
+        <p>AI-based system to detect malpractice activities using image processing and deep learning techniques, ensuring fairness in examination environments.</p>
+        <a href="https://github.com/Nikhilsai270405/Malpractice_Detection" target="_blank">🔗 View on GitHub</a>
+      </div>
+
+      <div class="card">
+        <h3>CGPA and SGPA Calculator (Java GUI)</h3>
+        <p>Java Swing-based desktop application to calculate CGPA and SGPA, designed with an easy-to-use graphical interface for students.</p>
+        <a href="https://github.com/Nikhilsai270405/cgpa-and-sgpa-calculator" target="_blank">🔗 View on GitHub</a>
+      </div>
+
+      <div class="card">
+        <h3>Railway Management System (SQL)</h3>
+        <p>Database management system for handling railway bookings, train schedules, and passenger details using SQL queries and schema design.</p>
+        <a href="https://github.com/Nikhilsai270405/railway_DBMS" target="_blank">🔗 View on GitHub</a>
+      </div>
+
+      <div class="card">
+        <h3>Sentiment Analysis on Movie Reviews (ML)</h3>
+        <p>Machine learning project that classifies movie reviews as positive or negative using NLP techniques and supervised learning algorithms.</p>
+        <a href="https://github.com/Nikhilsai270405/Sentiment_analysis" target="_blank">🔗 View on GitHub</a>
+      </div>
+
+      <div class="card">
+        <h3>Restaurant Recommendation System (ML/DS)</h3>
+        <p>Developed recommendation models using ML algorithms and data science techniques to suggest restaurants based on user preferences and reviews.</p>
+        <a href="https://github.com/Nikhilsai270405/Restaurant_management_system-ML-" target="_blank">🔗 ML Repo</a> 
+        <a href="https://github.com/Nikhilsai270405/Restaurant_Management_System_DS" target="_blank">🔗 DS Repo</a>
+      </div>
+
+      <div class="card">
+        <h3>Netflix Data Analysis Dashboard (Power BI)</h3>
+        <p>Interactive Power BI dashboard for analyzing Netflix content trends, genres, ratings, and global distribution of movies and shows.</p>
+        <a href="https://github.com/Nikhilsai270405/netflix_dashboard" target="_blank">🔗 View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications">
+    <h2>Internships & Certifications</h2>
+    <div class="certifications">
+      <div class="card">NASSCOM (AI, ML, DS Training) – Nov 2024 – Apr 2025</div>
+      <div class="card">Smart Interviews – DSA Course (Aug 2024 – Apr 2025)</div>
+      <div class="card">Plasmid Internship – AI/ML Projects (Mar 2025 – May 2025)</div>
+      <div class="card">Programming in Java (NPTEL – Elite, 60%)</div>
+      <div class="card">Cloud Computing (NPTEL – Elite, 65%)</div>
+      <div class="card">Smart IoT Agriculture System – GCET IoT Workshop</div>
+      <div class="card">Cognifyz Technologies – ML Projects (Apr 2025 – May 2025)</div>
+      <div class="card">Oracle Academy – Advanced Java (Feb 2024 – Apr 2024)</div>
+      <div class="card">CoderOne – ML Projects (Dec 2024 – Feb 2025)</div>
+      <div class="card">GeeksforGeeks – Full Stack Bootcamp (Mar – Jul 2025)</div>
+      <div class="card">GeeksforGeeks – AWS Cloud Practitioner (Jun – Jul 2025)</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:nallapatinikhilsai@gmail.com">nallapatinikhilsai@gmail.com</a></p>
+    <p>Phone: <a href="tel:+918143761228">+91 8143761228</a></p>
+    <div class="social">
+      <a href="https://www.linkedin.com/in/nikhil-sai-nallapati-978867308/" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/Nikhilsai270405" target="_blank">GitHub</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Nikhil Sai Nallapati | Portfolio</p>
+  </footer>
+</body>
+</html>
